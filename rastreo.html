@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Rastreo de Envíos | NimbusCR</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header>
+    <div class="contenedor header-contenido">
+
+        <div class="logo">
+            🚚 Nimbus<span>CR</span>
+        </div>
+
+        <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="rastreo.html" class="activo">Rastreo</a>
+            <a href="contacto.html">Contacto</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+    <section class="portada">
+        <div class="contenedor">
+
+            <h1>Rastreo de Envíos</h1>
+
+            <p>
+                Consulta el estado de tu mercancía
+                utilizando tu número de guía.
+            </p>
+
+        </div>
+    </section>
+
+    <section class="seccion">
+
+        <div class="contenedor">
+
+            <div class="titulo">
+
+                <h2>Consulta tu envío</h2>
+
+                <p>
+                    Introduce el número de guía para
+                    conocer el estado de tu paquete.
+                </p>
+
+            </div>
+
+            <form class="formulario" id="formRastreo">
+
+                <label for="guia">
+                    Número de guía:
+                </label>
+
+                <input
+                    type="text"
+                    id="guia"
+                    placeholder="Ejemplo: NCR001"
+                    required
+                >
+
+                <button type="submit" class="boton">
+                    Consultar envío
+                </button>
+
+                <div id="resultadoRastreo"
+                     class="resultado oculto"
+                     role="status"
+                     aria-live="polite">
+                </div>
+
+            </form>
+
+            <div class="informacion">
+
+                <h3>Números de guía de demostración</h3>
+
+                <p>NCR001 - En tránsito</p>
+                <p>NCR002 - En preparación</p>
+                <p>NCR003 - Entregado</p>
+                <p>NCR004 - En proceso de distribución</p>
+
+                <br>
+
+                <p>
+                    <strong>Nota:</strong> Este sistema es una
+                    demostración académica. Los envíos y sus
+                    estados son simulados.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>
+        © 2026 <span>NimbusCR</span> Soluciones Logísticas.
+        Todos los derechos reservados.
+    </p>
+     <p>
+        <span>Elaborado por:</span> Yacsen López Cambronero
+    </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

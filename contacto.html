@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Contacto y Cotización | NimbusCR</title>
+
+    <link rel="stylesheet" href="estilos.css">
+</head>
+
+<body>
+
+<header>
+    <div class="contenedor header-contenido">
+
+        <div class="logo">
+            🚚 Nimbus<span>CR</span>
+        </div>
+
+        <button class="menu-btn" aria-label="Abrir menú" aria-expanded="false">
+            ☰
+        </button>
+
+        <nav>
+            <a href="index.html">Inicio</a>
+            <a href="servicios.html">Servicios</a>
+            <a href="rastreo.html">Rastreo</a>
+            <a href="contacto.html" class="activo">Contacto</a>
+        </nav>
+
+    </div>
+</header>
+
+<main>
+
+    <section class="portada">
+
+        <div class="contenedor">
+
+            <h1>Contacto y Cotizaciones</h1>
+
+            <p>
+                Estamos para ayudarte con tus necesidades
+                de transporte y logística.
+            </p>
+
+        </div>
+
+    </section>
+
+    <section class="seccion">
+
+        <div class="contenedor">
+
+            <div class="titulo">
+
+                <h2>Solicita tu cotización</h2>
+
+                <p>
+                    Completa el siguiente formulario
+                    y conoce nuestros servicios.
+                </p>
+
+            </div>
+
+            <div class="contacto-info">
+
+                <p>📍 Costa Rica</p>
+
+                <p>📧 contacto@nimbuscr.com</p>
+
+                <p>🚚 NimbusCR Soluciones Logísticas</p>
+
+            </div>
+
+            <form class="formulario" id="formContacto">
+
+                <label for="nombre">
+                    Nombre completo:
+                </label>
+
+                <input
+                    type="text"
+                    id="nombre"
+                    placeholder="Escribe tu nombre"
+                    required
+                >
+
+                <label for="correo">
+                    Correo electrónico:
+                </label>
+
+                <input
+                    type="email"
+                    id="correo"
+                    placeholder="ejemplo@correo.com"
+                    required
+                >
+
+                <label for="telefono">
+                    Teléfono:
+                </label>
+
+                <input
+                    type="tel"
+                    id="telefono"
+                    placeholder="Número de teléfono"
+                    required
+                >
+
+                <label for="servicio">
+                    Servicio solicitado:
+                </label>
+
+                <select id="servicio" required>
+
+                    <option value="">
+                        Selecciona un servicio
+                    </option>
+
+                    <option value="Transporte terrestre">
+                        Transporte terrestre
+                    </option>
+
+                    <option value="Transporte de carga">
+                        Transporte de carga
+                    </option>
+
+                    <option value="Distribución nacional">
+                        Distribución nacional
+                    </option>
+
+                    <option value="Logística empresarial">
+                        Logística empresarial
+                    </option>
+
+                </select>
+
+                <label for="mensaje">
+                    Descripción de la solicitud:
+                </label>
+
+                <textarea
+                    id="mensaje"
+                    placeholder="Describe qué necesitas transportar..."
+                    required
+                ></textarea>
+
+                <button type="submit" class="boton">
+                    Enviar solicitud
+                </button>
+
+                <div id="resultadoContacto"
+                     class="resultado oculto"
+                     role="status"
+                     aria-live="polite">
+                </div>
+
+            </form>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>
+        © 2026 <span>NimbusCR</span> Soluciones Logísticas.
+        Todos los derechos reservados.
+    </p>
+     <p>
+        <span>Elaborado por:</span> Yacsen López Cambronero
+    </p>
+</footer>
+
+<script src="script.js"></script>
+
+</body>
+</html>

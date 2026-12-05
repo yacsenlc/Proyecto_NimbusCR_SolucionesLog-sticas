@@ -1,0 +1,28 @@
+
+name: Validar sitio NimbusCR
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validar:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Descargar repositorio
+        uses: actions/checkout@v4
+
+      - name: Comprobar archivos
+        run: |
+          test -f index.html
+          test -f style.css
+          test -f script.js
+
+      - name: Validar HTML
+        run: |
+          grep -qi "<html" index.html
+          grep -qi "</html>" index.html
+          echo "HTML validado correctamente"
